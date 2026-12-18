@@ -1,97 +1,30 @@
-<div align="center">
-  
-  <h1>
-    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-    Hi there, I'm Pham Hoang Phuc (pahopu)
-  </h1>
+# Hi, I am Pham Hoang Phuc (pahopu)
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Software+Engineer;Front-End+Specialist;Building+Scalable+ERP+Systems;Computer+Science+Enthusiast" alt="Typing SVG" />
-  </a>
+**Front-End Developer** · Ho Chi Minh City, Vietnam
 
-  <br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-pahopu--portfolio.vercel.app-2563eb?style=flat-square)](https://pahopu-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pahopu-0a66c2?style=flat-square)](https://www.linkedin.com/in/pahopu/)
+[![Email](https://img.shields.io/badge/Email-hoangphucpham.work%40gmail.com-ea4335?style=flat-square)](mailto:hoangphucpham.work@gmail.com)
 
-  <a href="https://pahopu-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/✨_Visit_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+## About
 
-  <br/><br/>
+2+ years building complex Vue 3 + TypeScript web apps: an ERP ecosystem, B2B healthcare SaaS, and accessibility-first screen-reader interfaces.
+Computer Science degree, GPA 9.14/10, University of Information Technology, VNU-HCM.
 
-  <div>
-    <a href="https://www.linkedin.com/in/pahopu/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"/>
-    </a>
-    <a href="mailto:hoangphucpham.work@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-    <a href="https://github.com/pahopu">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
-  </div>
+## Now
 
-</div>
+- **Front-End Developer at Spring Knowledge Global** (since 03/2026)
+  - CareLink, a healthcare SaaS.
+  - Uni-Voice Water Portal, a voice-first WebView portal for blind users, tested with TalkBack and VoiceOver.
+- **Previously: DVA Holdings** (05/2024 - 02/2026), ERP: Admin, POS and CRM.
 
-<br/>
+## Stack
 
-## 👨‍💻 About Me
+[![TypeScript, JavaScript, Vue, React, Next.js, Pinia, Tailwind CSS, HTML, CSS, Python, C++, Git, GitHub, Figma, Vite, Vitest](https://skillicons.dev/icons?i=ts,js,vue,react,nextjs,pinia,tailwind,html,css,python,cpp,git,github,figma,vite,vitest&perline=8)](https://skillicons.dev)
 
-I'm a **Front-End Engineer** based in Vietnam with a strong foundation in **Computer Science** (GPA 9.14/10). I specialize in bridging complex backend logic with smooth, interactive user interfaces using modern frameworks.
+## Selected projects
 
-- 🔭 I’m currently working at **DVA Group** building large-scale ERP systems.
-- 🌱 I’m deeply exploring **Next.js 15, React Server Components**, and **System Architecture**.
-- 💡 I enjoy optimizing performance and writing clean, maintainable code.
-
----
-
-## 🛠️ Technical Arsenal
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,vue,pinia,redux,tailwind,python,cpp,nodejs,graphql,git,github,figma,vscode,visualstudio,postman&perline=10" />
-  </a>
-</div>
-
-<br/>
-
-## 📈 Engineering Metrics
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=pahopu&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&rank_icon=percentile" alt="GitHub Stats" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pahopu&theme=tokyonight&show_icons=true&hide_border=true&layout=compact&langs_count=8" alt="Top Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="2">
-        <br/>
-        <img src="https://streak-stats.demolab.com?user=pahopu&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pahopu/pahopu/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pahopu/pahopu/output/github-contribution-grid-snake.svg">
-    <img alt="Snake Animation" src="https://raw.githubusercontent.com/pahopu/pahopu/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=pahopu&label=Profile%20Views&color=blue&style=flat-square" alt="pahopu" />
-  <br/>
-  <sub><i>Let's build something amazing together!</i></sub>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%"/>
-</div>
+- [**pahopu-portfolio**](https://github.com/pahopu/pahopu-portfolio): my portfolio site. Next.js 16, TypeScript, Tailwind v4, EN/VI, two themes, Playwright e2e tests and CI.
+- [**CS336_ImageSearch_Project2**](https://github.com/pahopu/CS336_ImageSearch_Project2): image search system for information retrieval. Python, Flask, Keras Xception, OpenCV.
+- [**SE102_SuperMarioBros3**](https://github.com/pahopu/SE102_SuperMarioBros3): Super Mario Bros 3 recreation in C++ with DirectX 10.
+- [**status_post_web**](https://github.com/pahopu/status_post_web): a simple status-post web app built with Vue.
