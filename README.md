@@ -1,10 +1,15 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Pham Hoang Phuc, Front-End Developer" width="100%">
+</picture>
+
 # Hi, I am Pham Hoang Phuc (pahopu)
 
 **Front-End Developer** · Ho Chi Minh City, Vietnam
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pahopu--portfolio.vercel.app-2563eb?style=flat-square)](https://pahopu-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pahopu-0a66c2?style=flat-square)](https://www.linkedin.com/in/pahopu/)
-[![Email](https://img.shields.io/badge/Email-hoangphucpham.work%40gmail.com-ea4335?style=flat-square)](mailto:hoangphucpham.work@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pahopu--portfolio.vercel.app-25527B?style=flat-square&labelColor=0E3458)](https://pahopu-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pahopu-25527B?style=flat-square&labelColor=0E3458)](https://www.linkedin.com/in/pahopu/)
+[![Email](https://img.shields.io/badge/Email-hoangphucpham.work%40gmail.com-25527B?style=flat-square&labelColor=0E3458)](mailto:hoangphucpham.work@gmail.com)
 
 ## About
 
